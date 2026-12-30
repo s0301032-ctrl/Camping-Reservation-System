@@ -1,16 +1,20 @@
-# 山嵐露營區訂位系統
+# 露營區訂位系統
 
 用 JavaFX 製作的露營區訂位程式，讓露營客選擇營位、日期與裝備，並自動計算費用。
 
 ## 操作影片
 
-（貼上影片連結）
+https://youtu.be/2tVFs624SkA
 
 ## 執行畫面
 
-![主畫面](screenshots/main.png)
+<img width="1031" height="806" alt="image" src="https://github.com/user-attachments/assets/0a4f07e2-6852-4b86-b5f6-68b0bd31de83" />
 
-![輸入錯誤時的提醒](screenshots/error.png)
+
+
+
+## 輸入錯誤時的提醒
+<img width="481" height="338" alt="image" src="https://github.com/user-attachments/assets/45a6d014-b831-4cdd-9062-d1dbc9bb6379" />
 
 ## 功能
 
@@ -29,4 +33,4 @@
 
 ## 作者
 
-（系級）李泳邑
+資管一甲-李泳邑
